@@ -24,6 +24,8 @@ import org.bukkit.plugin.java.JavaPlugin;
 public class TravaSurvival extends JavaPlugin implements Listener {
     private NamespacedKey mestreKey, elytraKey, molduraKey;
 
+    private Eventos eventos;
+
     @Override
     public void onEnable() {
         saveDefaultConfig();
@@ -32,6 +34,8 @@ public class TravaSurvival extends JavaPlugin implements Listener {
         molduraKey = new NamespacedKey(this, "moldura_de_jogador");
         receitas();
         getServer().getPluginManager().registerEvents(this, this);
+        eventos = new Eventos(this);
+        getServer().getPluginManager().registerEvents(eventos, this);
     }
 
     private void receitas() {
@@ -90,6 +94,7 @@ public class TravaSurvival extends JavaPlugin implements Listener {
 
     @Override
     public boolean onCommand(CommandSender s, Command c, String label, String[] args) {
+        if (eventos.comando(s, args)) return true;
         s.sendMessage("Nether: " + quando("dia-nether") + " | End: " + quando("dia-end"));
         return true;
     }

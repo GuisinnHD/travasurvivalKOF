@@ -1,5 +1,5 @@
 name: TravaSurvival
-version: '1.0'
+version: '1.1'
 main: br.survival.TravaSurvival
 api-version: '26.3'
 commands:

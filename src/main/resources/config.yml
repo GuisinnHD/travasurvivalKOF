@@ -5,3 +5,10 @@ dia-nether: 3
 dia-end: 7
 # Vira true sozinho quando o Olho Mestre é colocado no portal
 portal-liberado: false
+vida-por-jogador: 40
+horas-renascimento: 3
+proximo-dragao: 0
+# 0.2 = 20% de chance por dragão
+chance-livro: 0.2
+# MONDAY ... SATURDAY, SUNDAY
+dia-lua: SATURDAY
