@@ -1,0 +1,10 @@
+name: TravaSurvival
+version: '1.0'
+main: br.survival.TravaSurvival
+api-version: '26.3'
+commands:
+  trava:
+    description: Mostra quando o Nether e o End abrem
+permissions:
+  travasurvival.bypass:
+    default: false

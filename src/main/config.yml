@@ -1,0 +1,7 @@
+# Dia 1 do servidor (AAAA-MM-DD). TROQUE antes de abrir.
+inicio: '2027-01-02'
+fuso: 'America/Sao_Paulo'
+dia-nether: 3
+dia-end: 7
+# Vira true sozinho quando o Olho Mestre é colocado no portal
+portal-liberado: false
